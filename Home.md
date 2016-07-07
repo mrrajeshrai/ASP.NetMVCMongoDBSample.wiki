@@ -10,7 +10,7 @@ Welcome to the ASP.NetMVCMongoDBSample wiki!
 
 Step1: Download it from MongoDB official site.
 ![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/donwload%20mongodb.png?raw=true)
-Step2: Installation is very easy. After accepting agreement choose complete installation option.![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/solution.png?raw=true)
+Step2: Installation is very easy. After accepting agreement choose complete installation option.
 ![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/install%20mongodb.png?raw=true)
 Step3: Create a data folder as shown in picture. This folder will be used by MongoDB server to store data.
 ![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/data%20folderlocation.png?raw=true)
