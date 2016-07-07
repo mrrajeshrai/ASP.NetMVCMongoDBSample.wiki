@@ -31,6 +31,7 @@ Open command prompt go to the installation directory copied previously then type
 **Run Solution:**
 
 Open solution in visual studio and run it. 
+
 ![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/solution.png?raw=true)
 
 Here is the output. Enjoy :)
