@@ -9,7 +9,7 @@ Welcome to the ASP.NetMVCMongoDBSample wiki!
 **Install MongoDB:**
 
 Step1: Download it from MongoDB site.
-
+![](https://github.com/MrRajeshRai/ASP.NetMVCMongoDBSample/blob/master/ASP.NetMVCMongoDBSample/Images/donwload%20mongodb.png?raw=true)
 Step2: Install it.
 
 Step3: Create data folder.
