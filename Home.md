@@ -1,4 +1,6 @@
-Welcome to the ASP.NetMVCMongoDBSample wiki!
+Welcome to the ASP.NetMVCMongoDBSample.
+
+*_(Using 1.8.3 MongoDB driver for C#. In latest versions some methods are obsolete.)_*
 
 **Prerequisites:**
 
